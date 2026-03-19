@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Dev Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- NAV (Flexbox) -->
+  <nav class="navbar">
+    <div class="nav-logo">DevProject</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="todo.html">To-Do</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-text">
+      <span class="hero-tag">9-Day Web Dev Challenge</span>
+      <h1>Learn. Build. <em>Ship.</em></h1>
+      <p>A hands-on project covering HTML, CSS & JavaScript — forms, validation, layouts, DOM manipulation, and interactive UIs.</p>
+    </div>
+    <div class="hero-cards">
+      <div class="card-orb"></div>
+    </div>
+  </header>
+
+  <!-- GRID CONTENT AREA -->
+  <main class="grid-layout">
+    <section class="task-card" onclick="location.href='contact.html'">
+      <div class="task-num">01</div>
+      <h2>Contact Form</h2>
+      <p>HTML form with text, email fields and CSS styling with live JavaScript validation.</p>
+      <span class="tag">HTML · CSS · JS</span>
+    </section>
+
+    <section class="task-card" onclick="location.href='contact.html'">
+      <div class="task-num">02</div>
+      <h2>Form Validation</h2>
+      <p>Required field checks, email format validation, and real-time user feedback.</p>
+      <span class="tag">JavaScript</span>
+    </section>
+
+    <section class="task-card" onclick="location.href='todo.html'">
+      <div class="task-num">03</div>
+      <h2>Responsive Layout</h2>
+      <p>Flexbox navigation, CSS Grid content areas, and media queries for all screen sizes.</p>
+      <span class="tag">Flexbox · Grid</span>
+    </section>
+
+    <section class="task-card" onclick="location.href='todo.html'">
+      <div class="task-num">04</div>
+      <h2>Dynamic To-Do List</h2>
+      <p>Add, complete, and delete tasks dynamically using DOM manipulation.</p>
+      <span class="tag">DOM · JS</span>
+    </section>
+
+    <section class="task-card" onclick="location.href='quiz.html'">
+      <div class="task-num">05</div>
+      <h2>Media Queries</h2>
+      <p>Responsive design ensuring pages look great on mobile, tablet, and desktop.</p>
+      <span class="tag">CSS · Responsive</span>
+    </section>
+
+    <section class="task-card" onclick="location.href='quiz.html'">
+      <div class="task-num">06</div>
+      <h2>Interactive Quiz</h2>
+      <p>Multi-question quiz with scoring, feedback, and an image carousel on the results page.</p>
+      <span class="tag">Advanced JS</span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built over 9 Days · HTML · CSS · JavaScript</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>

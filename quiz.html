@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/quiz.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">DevProject</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="todo.html">To-Do</a></li>
+      <li><a href="quiz.html" class="active">Quiz</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <main class="quiz-page">
+
+    <!-- QUIZ SECTION -->
+    <section class="quiz-section" id="quizSection">
+      <div class="quiz-meta">
+        <span class="task-badge">Task 06</span>
+        <span class="quiz-progress" id="progressText">Question 1 of 6</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+      <div class="quiz-card" id="quizCard">
+        <div class="question-num" id="questionNum">Q1</div>
+        <h2 id="questionText">Loading...</h2>
+        <div class="options" id="optionsContainer"></div>
+        <div class="quiz-controls">
+          <span class="timer" id="timer">⏱ 20s</span>
+          <button class="btn-next" id="nextBtn" disabled>Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULT SECTION -->
+    <section class="result-section hidden" id="resultSection">
+      <div class="result-card">
+        <div class="result-emoji" id="resultEmoji">🎉</div>
+        <h2 id="resultTitle">Quiz Complete!</h2>
+        <p id="resultScore">You scored 5 out of 6</p>
+        <div class="score-bar-wrap">
+          <div class="score-bar-fill" id="scoreBarFill"></div>
+        </div>
+        <p id="resultFeedback"></p>
+        <button class="btn-restart" onclick="restartQuiz()">↺ Try Again</button>
+      </div>
+
+      <!-- IMAGE CAROUSEL -->
+      <div class="carousel-section">
+        <h3>Web Dev Inspiration</h3>
+        <p>A few things you're now capable of building!</p>
+        <div class="carousel">
+          <button class="carousel-btn prev" id="prevBtn">&#8592;</button>
+          <div class="carousel-track" id="carouselTrack">
+            <div class="carousel-slide active">
+              <div class="slide-visual slide-1"></div>
+              <span>Responsive Forms</span>
+            </div>
+            <div class="carousel-slide">
+              <div class="slide-visual slide-2"></div>
+              <span>Dynamic To-Do Apps</span>
+            </div>
+            <div class="carousel-slide">
+              <div class="slide-visual slide-3"></div>
+              <span>Interactive Quizzes</span>
+            </div>
+            <div class="carousel-slide">
+              <div class="slide-visual slide-4"></div>
+              <span>CSS Grid Layouts</span>
+            </div>
+            <div class="carousel-slide">
+              <div class="slide-visual slide-5"></div>
+              <span>Flexbox Navigation</span>
+            </div>
+          </div>
+          <button class="carousel-btn next" id="nextCarouselBtn">&#8594;</button>
+        </div>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/nav.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

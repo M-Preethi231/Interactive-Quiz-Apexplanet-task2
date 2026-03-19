@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/todo.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">DevProject</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="todo.html" class="active">To-Do</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <main class="todo-page">
+    <div class="todo-header">
+      <span class="task-badge">Task 03 &amp; 04</span>
+      <h1>Task Manager</h1>
+      <p>Add tasks, mark them complete, filter, and delete — all via DOM manipulation.</p>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+      <div class="stat"><span id="totalCount">0</span><label>Total</label></div>
+      <div class="stat"><span id="activeCount">0</span><label>Active</label></div>
+      <div class="stat"><span id="doneCount">0</span><label>Done</label></div>
+    </div>
+
+    <!-- Add Task -->
+    <div class="add-task-box">
+      <input type="text" id="taskInput" placeholder="What needs to be done?" maxlength="100"/>
+      <select id="prioritySelect">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button id="addTaskBtn" class="btn-add">+ Add</button>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="done">Completed</button>
+      <button class="filter-btn" data-filter="high">🔴 High Priority</button>
+      <button id="clearDoneBtn" class="btn-clear">Clear Done</button>
+    </div>
+
+    <!-- Task List -->
+    <ul class="task-list" id="taskList">
+      <!-- tasks injected by JS -->
+    </ul>
+
+    <p class="empty-state" id="emptyState">No tasks yet. Add one above!</p>
+  </main>
+
+  <script src="js/nav.js"></script>
+  <script src="js/todo.js"></script>
+</body>
+</html>
